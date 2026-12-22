@@ -5,7 +5,7 @@ const isProduction = process.env.NODE_ENV === 'production'
 // Статична демонстраційна версія для GitHub Pages (див. scripts/build-static-demo.mjs).
 // Збирається окремо від робочого сайту: інша адреса, окрема тека збірки.
 const isStaticDemo = process.env.DEMO_STATIC === 'true'
-const demoBasePath = process.env.DEMO_BASE_PATH ?? '/hydronom-demo/preview'
+const demoBasePath = process.env.DEMO_BASE_PATH ?? '/aquastyle-demo'
 
 /** Заголовки безпеки для всіх відповідей. */
 const securityHeaders = [
