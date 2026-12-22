@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="AquaStyle">
+  <circle cx="64" cy="64" r="62" fill="#1C1B19" stroke="#A6824B" stroke-width="2.5"/>
+  <rect x="30" y="30" width="68" height="68" fill="none" stroke="#A6824B" stroke-width="1.6"/>
+  <text x="64" y="77" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="500" letter-spacing="-2" fill="#C9A86A">AS</text>
+</svg>
