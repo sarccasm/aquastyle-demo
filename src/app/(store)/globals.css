@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --as-bg-warm: #f7f5f0;
+  --as-bg-stone: #ece8e0;
+  --as-surface: #ffffff;
+  --as-ink: #1c1b19;
+  --as-muted: #5c5953;
+  --as-border: #ddd7cc;
+  --as-accent: #8f6e38;
+  --as-accent-soft: #c9a86a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background-color: var(--as-bg-warm);
+  color: var(--as-ink);
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+}
+
+/* Видимий доступний фокус для навігації з клавіатури */
+:focus-visible {
+  outline: 2px solid var(--as-ink);
+  outline-offset: 2px;
+}
